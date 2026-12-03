@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void square_value() {
-    int x = 12;
-    int square = x * x;
-    (void)square;
-}
-
 void sum_squares() {
     int acc = 0;
     for (int i = -5; i <= 5; ++i) acc += i * i;
@@ -27,15 +21,18 @@ void average_values() {
 }
 
 extern "C" int prime_vale();
-extern "C" void vivid_meadow();
-extern "C" void vivid_marble();
+extern "C" void quiet_harbor();
+extern "C" void amber_meadow();
+extern "C" void clever_fjord();
+extern "C" void quiet_marble();
 
 int main() {
-    square_value();
     sum_squares();
     count_down();
     average_values();
-    vivid_meadow();
-    vivid_marble();
+    quiet_harbor();
+    amber_meadow();
+    clever_fjord();
+    quiet_marble();
     return prime_vale();
 }
